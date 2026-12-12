@@ -48,7 +48,7 @@
 
   var TICK = '<svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.6L14 7.6"/></svg>';
   function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
-  var join = document.body.getAttribute('data-join') || 'index.html#waitlist';
+  var join = document.body.getAttribute('data-join') || 'https://app.getsupergrowth.com/sign-in';
 
   function card(kind, name, p, items, opts) {
     opts = opts || {};
@@ -59,7 +59,7 @@
       (p.note ? '<p class="plx__note">' + esc(p.note) + '</p>' : '') +
       '<ul>' + items.map(function (t) { return '<li>' + TICK + '<span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' +
       (opts.soon ? '<div class="plx__soon"><span>Coming soon</span><b>' + esc(opts.soon[0]) + '</b><p>' + esc(opts.soon[1]) + '</p></div>' : '') +
-      '<a class="plx__btn' + (opts.hot ? ' plx__btn--hot' : '') + '" href="' + join + '">Join the waitlist</a>' +
+      '<a class="plx__btn' + (opts.hot ? ' plx__btn--hot' : '') + '" href="' + join + '">Join for free</a>' +
       '</div>';
   }
 

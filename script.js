@@ -283,7 +283,7 @@
       submitBtn.disabled = true;
       submitBtn.textContent = 'Sending…';
       sendSignup(data).then(function () {
-        $('#inviteLink').textContent = 'supergrowth.in/join?ref=' + encodeURIComponent(data.handle.toLowerCase());
+        $('#inviteLink').textContent = 'supergrowth.bio/join?ref=' + encodeURIComponent(data.handle.toLowerCase());
         showStep(3);
       }).catch(function () {
         $('#errSubmit').textContent = 'We couldn’t send that. Check your connection and try again.';
@@ -330,12 +330,12 @@
       });
     });
 
-    // hero "supergrowth.in/ yourname · Reserve": the name they want goes into the waitlist's handle field
+    // hero "supergrowth.bio/ yourname · Reserve": the name they want goes into the waitlist's handle field
     var claim = $('#heroClaim');
     if (claim) {
       var alias = $('#heroAlias');
       var aliasError = function (v) {
-        return !v ? 'Type the name you want after supergrowth.in/'
+        return !v ? 'Type the name you want after supergrowth.bio/'
           : !/^[a-z0-9._]{3,30}$/.test(v) ? 'Use 3–30 letters, numbers, dots or underscores.'
           : '';
       };
@@ -348,8 +348,7 @@
         var msg = aliasError(alias.value);
         setErr(alias, 'errClaim', msg);
         if (msg) { alias.focus(); return; }
-        handle.value = alias.value;
-        openWaitlist('', 'hero-claim');
+        location.href = 'https://app.getsupergrowth.com/sign-in';
       });
     }
 

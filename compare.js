@@ -28,7 +28,7 @@
   // page and help centre disagree on; Beacons' link shortener). Later and Shorby are not compared: too little was confirmed.
   var COLS = [
     { name: 'supergrowth', us: true,
-      cta: 'Claim your link', href: '#waitlist',
+      cta: 'Claim your link', href: 'https://app.getsupergrowth.com/sign-in',
       facts: { profile_card: 'yes', re_plugins: 'yes', free: 'yes', templates: 'yes', links: 'yes', dm_comment: 'yes', dm_story: 'yes', digital: 'yes', locked: 'yes', magnet: 'yes', upi: 'yes', fee: '5%', re_listings: 'yes', re_sync: 'yes', re_offers: 'yes' } },
     { name: 'Linktree',
       facts: { free: 'yes', templates: 'yes', links: 'yes', dm_comment: 'yes', digital: 'paid', upi: 'no' } },

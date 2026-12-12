@@ -68,7 +68,7 @@
     // ?nonav=1 (the Bio page tab): everything reacts to a tap but nothing opens
     // the pages are plain copies (templates/), so checkout can't run: every preview is look-only
     check().then(function (ok) { if (ok) frame.src = APP + path + '/index.html?embed=1&nonav=1'; });
-    if (urlEl) urlEl.textContent = 'supergrowth.in' + path;
+    if (urlEl) urlEl.textContent = 'supergrowth.bio' + path;
   }
   // the demo creators (seed-demo.js) and which page / product each preview is showing
   // the Bio page tab opens on Meera's fitness page; SuperDM and Products stay on Ananya

@@ -149,7 +149,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css?v=20261125f" />
-<link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 </head>
 <body>
 
@@ -226,7 +228,7 @@
             <div class="phone__status"><span>9:41</span><span class="phone__island"></span><span class="phone__sig">▮▮▮ ◔</span></div>
             <div class="phone__url" id="demoPageUrl">supergrowth.bio/meera.fit</div>
             <div class="demo__frame"><iframe id="demoPageFrame" title="A live supergrowth bio page"></iframe></div>
-            <div class="demo-offline" hidden><b>The live demo is offline</b><p>Start the supergrowth server, then try again.</p><button class="btn btn--dark" type="button" data-demo-retry>Try again</button></div>
+            <div class="demo-offline" hidden></div>
           </div>
         </div>
       </div>
@@ -292,7 +294,7 @@
             <div class="phone__status"><span>9:41</span><span class="phone__island"></span><span class="phone__sig">▮▮▮ ◔</span></div>
             <div class="phone__url" id="demoProductUrl">supergrowth.bio/ananya.glows/p/pm-routine</div>
             <div class="demo__frame"><iframe id="demoProductFrame" title="A live supergrowth product page"></iframe></div>
-            <div class="demo-offline" hidden><b>The live demo is offline</b><p>Start the supergrowth server, then try again.</p><button class="btn btn--dark" type="button" data-demo-retry>Try again</button></div>
+            <div class="demo-offline" hidden></div>
           </div>
         </div>
       </div>
@@ -413,7 +415,7 @@
             <div class="pcm__card pcx__card pcx__card--realtor" aria-hidden="true">
               <div class="pcm__head">
                 <img class="pcm__av pcx__av--re pcx__photo" src="assets/realtor-rahul.jpg" alt="" width="40" height="40" />
-                <span class="pcm__who"><b>Ryan Patel</b><small>Realtor · Toronto</small></span>
+                <span class="pcm__who"><b>Ryan Patel</b><small>Example realtor · Toronto</small></span>
                 <span class="pcx__verified"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 10.4l3 3L14.5 7"/></svg>Verified</span>
               </div>
               <div class="pcx__row">
@@ -764,7 +766,6 @@
 
   <div class="success wl-done" id="waitlistDone" hidden>
     <span class="success__tick">✓</span>
-    <p class="success__rank">You're <b id="wlRank">#312</b>.</p>
     <p class="success__sub">Invite other creators to move up the list.</p>
     <div class="invite"><code id="inviteLink">supergrowth.bio/join?ref=you</code><button class="btn btn--dark" type="button" id="copyInvite">Copy your invite link</button></div>
   </div>

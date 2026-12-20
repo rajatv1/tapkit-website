@@ -2171,6 +2171,8 @@ main > .hero--full .hero__inner.container{max-width:1320px;padding-left:44px;pad
 .rstat--us b{color:#fff}
 .rstat--us p{margin:0;color:#c9d1d6;font-size:15px}
 .rsrc{margin-top:18px;text-align:center;font-size:12.5px;color:var(--muted)}
+.rsrc a{text-decoration:underline;text-underline-offset:2px}
+.rsrc a:hover{color:var(--ink,inherit)}
 .rmath{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1080px;margin:0 auto}
 .rmath__card{padding:26px}
 .rmath__card h3{font-size:18px;font-weight:700;letter-spacing:-.02em;margin:0 0 10px}

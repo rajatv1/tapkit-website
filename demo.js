@@ -54,6 +54,8 @@
   /* ---------- live pages in the phone ---------- */
   var pageFrame = $('#demoPageFrame'), productFrame = $('#demoProductFrame');
   var online = null;   // null = not checked yet
+  // the fallback text is added here, not in the HTML, so search engines never index it
+  $$('.demo-offline').forEach(function (o) { o.innerHTML = '<b>The demo couldn\u2019t load</b><p>Check your connection, then try again.</p><button class="btn btn--dark" type="button" data-demo-retry>Try again</button>'; });
   function check() {
     if (online !== null) return Promise.resolve(online);
     if (!APP) { online = false; $$('.demo-offline').forEach(function (o) { o.hidden = false; }); return Promise.resolve(online); }

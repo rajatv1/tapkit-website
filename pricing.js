@@ -1,6 +1,7 @@
 /* ============================================================
    supergrowth — plans and prices (pricing.html, realtors.html)
-   One source for every price on the site. Prices are in dollars.
+   One source for every price on the site. Pro is not priced yet ("coming soon") and the
+   first 100 users get Pro free.
    Markup:  <div data-plans="creators|realtors"></div>          the three plan cards
             <div data-plans-table="creators|realtors"></div>    the "what's in each plan" table
             <div data-plans-tabs></div>                          optional Creators / Realtors switch
@@ -12,9 +13,9 @@
   'use strict';
 
   var PRICE = {
-    free:   { usd: '$0',  per: '/month' },
-    pro:    { usd: '$10', per: '/month' },
-    annual: { usd: '$99', per: '/year', note: 'About $8.25 a month' }
+    free:   { usd: '$0',   per: '/month', note: 'Free forever', head: 'Free forever' },
+    pro:    { usd: 'Soon', per: '',       note: 'Pro pricing is coming soon', head: 'Coming soon' },
+    first:  { usd: '$0',   per: '',       note: 'For the first 100 users', head: 'Free' }
   };
 
   var PLANS = {
@@ -23,8 +24,8 @@
       free:   ['Bio page', 'Links with tap counts', 'Shareable profile card', 'Basic analytics', 'Limited products'],
       pro:    ['Everything in Free', 'Advanced SuperDM', 'SuperDM workflows', 'Unlimited products', 'Advanced analytics', 'Customization'],
       soon:   ['Business Connect', 'Brand and agency discovery, plus creator-business workflows.'],
-      flag:   'Free for founding creators',
-      founding: 'Founding creators on the waitlist get Pro free for their first year.',
+      flag:   '100 spots only',
+      founding: 'The first 100 users get every Pro feature free. Pro pricing is coming soon.',
       table: [
         ['Bio page', 'yes', 'yes', 'yes'], ['Links with tap counts', 'yes', 'yes', 'yes'], ['Shareable profile card', 'yes', 'yes', 'yes'],
         ['Basic analytics', 'yes', 'yes', 'yes'], ['Products', 'Limited', 'Unlimited', 'Unlimited'], ['Advanced SuperDM', 'no', 'yes', 'yes'],
@@ -37,7 +38,7 @@
       free:   ['Bio page', 'Links with tap counts', 'Shareable profile', 'Basic analytics'],
       pro:    ['Everything in Free', 'Trust card: homes sold, reviews, areas, licence', 'Your brokerage’s listings on your page', 'Price drops and sales update on their own', 'SuperDM for open houses', 'Commission offers from your brokerage', 'Advanced analytics and customization'],
       soon:   null,
-      flag:   'Best value',
+      flag:   '100 spots only',
       founding: 'First 25 brokerages are set up by us personally, with onboarding done for you inside a week.',
       table: [
         ['Bio page', 'yes', 'yes', 'yes'], ['Links with tap counts', 'yes', 'yes', 'yes'], ['Basic analytics', 'yes', 'yes', 'yes'],
@@ -70,7 +71,7 @@
     return '<div class="plx__grid">' +
       card('free', 'Free', PRICE.free, a.free) +
       card('pro', 'Pro', PRICE.pro, a.pro, { soon: a.soon }) +
-      card('annual', 'Pro Annual', PRICE.annual, ['Everything in Pro', 'Two months free compared with monthly'], { hot: true, flag: a.flag }) +
+      card('first', 'First 100 users', PRICE.first, ['Everything in Pro, free', 'No card needed', 'Spots go in sign-up order'], { hot: true, flag: a.flag }) +
       '</div><p class="plx__founding"><span>★</span> ' + esc(a.founding) + '</p>';
   }
 
@@ -82,8 +83,8 @@
   function table(aud) {
     var a = PLANS[aud];
     var head = '<tr><th scope="col"><span class="sr-only">Feature</span></th>' +
-      [['Free', PRICE.free], ['Pro', PRICE.pro], ['Pro Annual', PRICE.annual]].map(function (c, i) {
-        return '<th scope="col"' + (i === 2 ? ' class="plx__hotcol"' : '') + '>' + c[0] + '<i>' + c[1].usd + c[1].per + '</i></th>';
+      [['Free', PRICE.free], ['Pro', PRICE.pro], ['First 100 users', PRICE.first]].map(function (c, i) {
+        return '<th scope="col"' + (i === 2 ? ' class="plx__hotcol"' : '') + '>' + c[0] + '<i>' + c[1].head + '</i></th>';
       }).join('') + '</tr>';
     var rows = a.table.map(function (r) {
       return '<tr><th scope="row">' + esc(r[0]) + '</th><td>' + cell(r[1]) + '</td><td>' + cell(r[2]) + '</td><td>' + cell(r[3]) + '</td></tr>';

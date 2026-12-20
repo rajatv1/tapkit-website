@@ -1,6 +1,6 @@
 # supergrowth
 
-> supergrowth is a link-in-bio and Instagram comment-to-DM automation tool for creators and realtors. Build a bio page, send your link automatically by DM when someone comments a word (SuperDM), count every tap on short links, and sell digital products paid by UPI or card. Free to start, no follower minimum; Pro is $10 a month or $99 a year. Made in Canada and India.
+> supergrowth is a link-in-bio and Instagram comment-to-DM automation tool for creators and realtors. Build a bio page, send your link automatically by DM when someone comments a word (SuperDM), count every tap on short links, and sell digital products paid by UPI or card. Building a page is free, with no follower minimum and no card needed; the first 100 users get every Pro feature free, and Pro pricing is coming soon. Made in Canada and India.
 
 ## Product
 - [SuperDM: Instagram comment-to-DM automation](https://getsupergrowth.com/superdm): someone comments your word, replies to your story or messages you, and your link is sent by DM in about a second. Built on Instagram's official API; it only replies to people who reached out first.
@@ -13,4 +13,4 @@
 - [For realtors](https://getsupergrowth.com/realtors): Instagram lead generation for agents and brokerages in the US and Canada.
 
 ## Pricing
-- [Pricing](https://getsupergrowth.com/pricing): Free plan (bio page, links, basic analytics). Pro $10/month or $99/year.
+- [Pricing](https://getsupergrowth.com/pricing): Free plan (bio page, links, basic analytics), free forever. The first 100 users get Pro free; Pro pricing is coming soon.

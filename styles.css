@@ -2200,6 +2200,13 @@ main > .hero--full .hero__inner.container{max-width:1320px;padding-left:44px;pad
 .post-card span{font-weight:600;color:var(--accent)}
 .post__next{margin-top:40px;padding-top:20px;border-top:1px solid var(--line-2)}
 .post-cta{text-align:center}
+.post__note{background:var(--bg-2,#f5f5f4);border-radius:12px;padding:14px 16px;font-size:14.5px;color:var(--muted)}
+.post__table{overflow-x:auto;margin:0 0 18px;border:1px solid var(--line-2);border-radius:14px}
+.post__table table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;line-height:1.45}
+.post__table th,.post__table td{padding:11px 12px;border-bottom:1px solid var(--line-2);text-align:left;vertical-align:top}
+.post__table thead th{font-weight:650;background:var(--bg-2,#f5f5f4)}
+.post__table tbody tr:last-child th,.post__table tbody tr:last-child td{border-bottom:0}
+.post__table tbody th{font-weight:650}
 .rmath{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1080px;margin:0 auto}
 .rmath__card{padding:26px}
 .rmath__card h3{font-size:18px;font-weight:700;letter-spacing:-.02em;margin:0 0 10px}

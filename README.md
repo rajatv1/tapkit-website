@@ -62,6 +62,10 @@ If you change the Apps Script later, use **Deploy → Manage deployments → Edi
 
 To use a form service instead (e.g. Formspree), paste its form URL into `WAITLIST_ENDPOINT`; it is sent as a normal form POST.
 
+## Pre-rendered tables (for search engines)
+
+The plan cards and plan table (`pricing.js`, on pricing.html and realtors.html) and the homepage comparison (`compare.js`) are also written into the HTML, so Google and AI crawlers can read them without running JavaScript. The scripts re-render them on load. After changing a price, plan or comparison fact in the script, refresh the HTML copy: open the page in a browser, copy the rendered `innerHTML` of `[data-plans]`, `[data-plans-table]`, `[data-plans-tabs]` (or `#cmp3Head`, `#cmp3Body`, `#cmp3Note`) and paste it into the same element in the .html file. The India prices on pricing.html (`#india`) are plain HTML.
+
 ## The live demo
 
 The hero demo (`#demo`) and the layouts gallery show the demo creators' pages from `templates/` (the `data-app` attribute), so the site needs no running server. They are plain copies, shown look-only: nothing can be bought or signed up for in them. The demo creators — `ananya.glows`, `kabir.beats`, `meera.fit`, `rohan.studio`, `tara.frames`, `daniel.models` — come from `tapkit-app/server/scripts/seed-demo.js`. After changing them (or the page design), refresh the copies:

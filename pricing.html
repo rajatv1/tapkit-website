@@ -47,6 +47,36 @@
      "name": "Pro (yearly)",
      "price": "99",
      "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Free (India)",
+     "price": "0",
+     "priceCurrency": "INR",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "IN"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Pro monthly (India)",
+     "price": "400",
+     "priceCurrency": "INR",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "IN"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Pro yearly (India)",
+     "price": "3999",
+     "priceCurrency": "INR",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "IN"
+     }
     }
    ]
   },
@@ -184,8 +214,8 @@
      Creators and realtors, one at a time (pricing.js holds every price: dollars first, India price under it) -->
 <section class="section section--tint plans" id="plans">
   <div class="container">
-    <div class="plx__tabs" data-plans-tabs aria-label="Show plans for"></div>
-    <div data-plans="creators"></div>
+    <div class="plx__tabs" data-plans-tabs aria-label="Show plans for"><button type="button" role="tab" data-aud="creators" aria-selected="true">For creators</button><button type="button" role="tab" data-aud="realtors" aria-selected="false">For realtors</button></div>
+    <div data-plans="creators"><div class="plx__grid"><div class="plx__card"><b class="plx__name">Free</b><div class="plx__price"><b>$0</b><i>/month</i></div><ul><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Bio page</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Links with tap counts</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Shareable profile card</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Basic analytics</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Limited products</span></li></ul><a class="plx__btn" href="https://app.getsupergrowth.com/sign-in">Join for free</a></div><div class="plx__card"><b class="plx__name">Pro</b><div class="plx__price"><b>$10</b><i>/month</i></div><ul><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Everything in Free</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Advanced SuperDM</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>SuperDM workflows</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Unlimited products</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Advanced analytics</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Customization</span></li></ul><div class="plx__soon"><span>Coming soon</span><b>Business Connect</b><p>Brand and agency discovery, plus creator-business workflows.</p></div><a class="plx__btn" href="https://app.getsupergrowth.com/sign-in">Join for free</a></div><div class="plx__card plx__card--hot"><span class="plx__flag">Free for founding creators</span><b class="plx__name">Pro Annual</b><div class="plx__price"><b>$99</b><i>/year</i></div><p class="plx__note">About $8.25 a month</p><ul><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Everything in Pro</span></li><li><svg class="plx__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg><span>Two months free compared with monthly</span></li></ul><a class="plx__btn plx__btn--hot" href="https://app.getsupergrowth.com/sign-in">Join for free</a></div></div><p class="plx__founding"><span>★</span> Founding creators on the waitlist get Pro free for their first year.</p></div>
   </div>
 </section>
 
@@ -195,7 +225,25 @@
     <div class="section__head">
       <h2>What&#39;s in each plan</h2>
     </div>
-    <div data-plans-table="creators"></div>
+    <div data-plans-table="creators"><div class="plx__tablewrap"><table class="plx__table"><thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free<i>$0/month</i></th><th scope="col">Pro<i>$10/month</i></th><th scope="col" class="plx__hotcol">Pro Annual<i>$99/year</i></th></tr></thead><tbody><tr><th scope="row">Bio page</th><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Links with tap counts</th><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Shareable profile card</th><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Basic analytics</th><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Products</th><td>Limited</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope="row">Advanced SuperDM</th><td><span class="plx__dash" aria-label="Not included">—</span></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">SuperDM workflows</th><td><span class="plx__dash" aria-label="Not included">—</span></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Advanced analytics</th><td><span class="plx__dash" aria-label="Not included">—</span></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Customization</th><td><span class="plx__dash" aria-label="Not included">—</span></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td><td><svg class="plx__tick" viewBox="0 0 20 20" role="img" aria-label="Included"><circle cx="10" cy="10" r="9"></circle><path d="M6 10.4l2.6 2.6L14 7.6"></path></svg></td></tr><tr><th scope="row">Business Connect</th><td><span class="plx__dash" aria-label="Not included">—</span></td><td>Coming soon</td><td>Coming soon</td></tr><tr><th scope="row">Fee per sale</th><td>5%</td><td>5%</td><td>5%</td></tr></tbody></table></div></div>
+  </div>
+</section>
+
+<!-- ───────────────────────── PRICING IN INDIA ───────────────────────── -->
+<section class="section" id="india">
+  <div class="container">
+    <div class="section__head">
+      <h2>Pricing in India</h2>
+      <p>The same plans and features, priced in rupees for creators in India.</p>
+    </div>
+    <div class="plx__tablewrap"><table class="plx__table">
+      <caption class="sr-only">supergrowth plans and prices in India, in rupees</caption>
+      <thead><tr><th scope="col"><span class="sr-only">Plan</span></th><th scope="col">Free</th><th scope="col">Pro</th><th scope="col" class="plx__hotcol">Pro Annual</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Price</th><td>₹0</td><td>₹400 a month</td><td>₹3,999 a year</td></tr>
+        <tr><th scope="row">Fee on digital product sales</th><td>5%</td><td>5%</td><td>5%</td></tr>
+      </tbody>
+    </table></div>
   </div>
 </section>
 

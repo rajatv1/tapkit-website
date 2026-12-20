@@ -5,6 +5,8 @@
             <div data-plans-table="creators|realtors"></div>    the "what's in each plan" table
             <div data-plans-tabs></div>                          optional Creators / Realtors switch
                                                                  (switches every [data-plans] and [data-plans-table] on the page)
+   The HTML carries a pre-rendered copy of the cards and table (for search engines); this script
+   re-renders them on load. After changing a price or plan here, update that copy too (see README).
    ============================================================ */
 (function () {
   'use strict';

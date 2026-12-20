@@ -4,6 +4,8 @@
    Values: 'yes' | 'no' | 'paid' (paid plans only) | any short text.
    A fact that was not confirmed on a tool's own site shows as a dash,
    so only facts that were checked are ever stated. Keep CHECKED current.
+   index.html carries a pre-rendered copy of this table (for search engines); this script re-renders it
+   on load. After changing the data here, update that copy too (see README).
    ============================================================ */
 (function () {
   'use strict';

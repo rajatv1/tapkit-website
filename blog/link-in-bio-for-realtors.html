@@ -8,11 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Link in Bio for Realtors: What to Put on Your Page | supergrowth</title>
-<meta name="description" content="What a realtor's link in bio page should show: listings, reviews, homes sold, your licence line and a way to book a call, plus how to answer listing comments in seconds." />
+<meta name="description" content="What a realtor's link in bio page should show: listings, reviews, homes sold, your licence line and a booking link, plus fast replies to comments." />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -29,7 +34,7 @@
    "headline": "Link in Bio for Realtors: What to Put on Your Page",
    "description": "What a realtor's link in bio page should show: listings, reviews, homes sold, your licence line and a way to book a call, plus how to answer listing comments in seconds.",
    "datePublished": "2026-12-20",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-23",
    "mainEntityOfPage": "https://getsupergrowth.com/blog/link-in-bio-for-realtors",
    "url": "https://getsupergrowth.com/blog/link-in-bio-for-realtors",
    "image": "https://getsupergrowth.com/assets/share.png",
@@ -154,6 +159,18 @@
 <h2>Keep it current</h2>
 <p>A page with sold homes still listed as available looks careless. On supergrowth, realtor pages can show your brokerage’s listings and update when a price drops or a home sells. See <a href="/realtors">supergrowth for realtors</a>.</p>
 <p class="post__next">Next: <a href="/blog/what-is-a-link-page">What is a link page?</a> · <a href="/blog/">All posts</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="moreT">
+  <div class="container">
+    <div class="section__head"><h2 id="moreT">More guides</h2></div>
+    <div class="post-grid">
+<a class="card post-card" href="/blog/what-is-a-link-page"><i>5 min read</i><b>What is a link page?</b><p>One page that holds all your links, so the single link in your Instagram bio can lead everywhere.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/instagram-comment-to-dm"><i>6 min read</i><b>How to auto-DM everyone who comments on your post</b><p>Pick a post and a word, and send your link by DM to everyone who comments.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/sell-digital-products-instagram-upi"><i>6 min read</i><b>How to sell digital products on Instagram</b><p>Sell guides, recipes, presets and notes, paid by UPI or card, delivered instantly.</p><span>Read →</span></a>
+    </div>
+    <p style="text-align:center;margin-top:22px"><a href="/blog/">All guides →</a></p>
   </div>
 </section>
 

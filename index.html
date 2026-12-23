@@ -8,6 +8,11 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -637,6 +642,19 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── FROM THE BLOG ───────────────────────── -->
+<section class="section" aria-labelledby="blogT">
+  <div class="container">
+    <div class="section__head"><h2 id="blogT">From the blog</h2></div>
+    <div class="post-grid">
+<a class="card post-card" href="/blog/what-is-a-link-page"><i>5 min read</i><b>What is a link page?</b><p>One page that holds all your links, so the single link in your Instagram bio can lead everywhere.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/instagram-comment-to-dm"><i>6 min read</i><b>How to auto-DM everyone who comments on your post</b><p>Pick a post and a word, and send your link by DM to everyone who comments.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/best-free-link-in-bio-tools"><i>7 min read</i><b>Best free link in bio tools</b><p>Free plans, selling, auto DMs, fees and UPI, compared for India, Canada and the USA.</p><span>Read →</span></a>
+    </div>
+    <p style="text-align:center;margin-top:22px"><a href="/blog/">All guides →</a> · <a href="/compare">supergrowth vs Linktree, Beacons and Stan Store →</a></p>
   </div>
 </section>
 

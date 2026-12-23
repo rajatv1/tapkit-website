@@ -8,6 +8,11 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -471,6 +476,17 @@
     <h2>Reply to every lead in seconds</h2>
     <p>Join free as a realtor or a brokerage. The first 25 brokerages are set up by us personally.</p>
     <div class="hero__cta"><a class="btn btn--dark btn--lg" href="https://app.getsupergrowth.com/sign-in">Join for free</a></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="guidesT">
+  <div class="container">
+    <div class="section__head"><h2 id="guidesT">Guides</h2></div>
+    <div class="post-grid">
+<a class="card post-card" href="/blog/link-in-bio-for-realtors"><i>5 min read</i><b>Link in bio for realtors</b><p>What a realtor's page should show: listings, reviews, homes sold and a way to book a call.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/instagram-comment-to-dm"><i>6 min read</i><b>How to auto-DM everyone who comments on your post</b><p>Pick a post and a word, and send your link by DM to everyone who comments.</p><span>Read →</span></a>
+    </div>
+    <p style="text-align:center;margin-top:22px"><a href="/blog/">All guides →</a></p>
   </div>
 </section>
 

@@ -8,11 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>How to Auto-DM Everyone Who Comments on Your Instagram Post | supergrowth</title>
-<meta name="description" content="Comment-to-DM, step by step: pick a post and a word, write the message, and send your link automatically to everyone who comments. What it is, why it works, and how to stay within Instagram's rules." />
+<title>How to Auto-DM Everyone Who Comments on Instagram</title>
+<meta name="description" content="Comment-to-DM step by step: pick a post and a word, write the message, and auto-send your link to everyone who comments, within Instagram's rules." />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -29,7 +34,7 @@
    "headline": "How to Auto-DM Everyone Who Comments on Your Instagram Post",
    "description": "Comment-to-DM, step by step: pick a post and a word, write the message, and send your link automatically to everyone who comments. What it is, why it works, and how to stay within Instagram's rules.",
    "datePublished": "2026-12-20",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-23",
    "mainEntityOfPage": "https://getsupergrowth.com/blog/instagram-comment-to-dm",
    "url": "https://getsupergrowth.com/blog/instagram-comment-to-dm",
    "image": "https://getsupergrowth.com/assets/share.png",
@@ -168,6 +173,18 @@
 <h2>Comment-to-DM for selling</h2>
 <p>The DM does not have to be just a link. It can be a button to pay for a recipe, a guide or a preset pack. They comment, get the button, pay by UPI or card, and the file unlocks. Read <a href="/blog/sell-digital-products-instagram-upi">how to sell digital products on Instagram</a>.</p>
 <p class="post__next">Next: <a href="/blog/sell-digital-products-instagram-upi">How to sell digital products on Instagram</a> · <a href="/blog/">All posts</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="moreT">
+  <div class="container">
+    <div class="section__head"><h2 id="moreT">More guides</h2></div>
+    <div class="post-grid">
+<a class="card post-card" href="/blog/what-is-a-link-page"><i>5 min read</i><b>What is a link page?</b><p>One page that holds all your links, so the single link in your Instagram bio can lead everywhere.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/sell-digital-products-instagram-upi"><i>6 min read</i><b>How to sell digital products on Instagram</b><p>Sell guides, recipes, presets and notes, paid by UPI or card, delivered instantly.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/link-in-bio-for-realtors"><i>5 min read</i><b>Link in bio for realtors</b><p>What a realtor's page should show: listings, reviews, homes sold and a way to book a call.</p><span>Read →</span></a>
+    </div>
+    <p style="text-align:center;margin-top:22px"><a href="/blog/">All guides →</a></p>
   </div>
 </section>
 

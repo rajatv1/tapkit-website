@@ -8,6 +8,11 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />

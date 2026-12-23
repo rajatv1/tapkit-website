@@ -8,11 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>What Is a Link Page (Link in Bio)? A Simple Guide for Creators | supergrowth</title>
-<meta name="description" content="A link page is one page that holds all your links, so the single link in your Instagram bio can lead everywhere. What it is, what to put on it, and how to make one free." />
+<title>What Is a Link Page (Link in Bio)? A Simple Guide</title>
+<meta name="description" content="A link page holds all your links, so the one link in your Instagram bio leads everywhere. What it is, what to put on it, and how to make one free." />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -29,7 +34,7 @@
    "headline": "What Is a Link Page (Link in Bio)? A Simple Guide for Creators",
    "description": "A link page is one page that holds all your links, so the single link in your Instagram bio can lead everywhere. What it is, what to put on it, and how to make one free.",
    "datePublished": "2026-12-20",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-23",
    "mainEntityOfPage": "https://getsupergrowth.com/blog/what-is-a-link-page",
    "url": "https://getsupergrowth.com/blog/what-is-a-link-page",
    "image": "https://getsupergrowth.com/assets/share.png",
@@ -167,6 +172,18 @@
 <h2>Go one step further: send the link by DM</h2>
 <p>A link page works when people go to your profile. Many never do. With <a href="/superdm">SuperDM</a>, when someone comments a word on your reel, your link arrives in their DMs in about a second, so the people who are interested right now get it right now. Read <a href="/blog/instagram-comment-to-dm">how comment-to-DM works</a>.</p>
 <p class="post__next">Next: <a href="/blog/instagram-comment-to-dm">How to auto-DM everyone who comments on your post</a> · <a href="/blog/">All posts</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="moreT">
+  <div class="container">
+    <div class="section__head"><h2 id="moreT">More guides</h2></div>
+    <div class="post-grid">
+<a class="card post-card" href="/blog/instagram-comment-to-dm"><i>6 min read</i><b>How to auto-DM everyone who comments on your post</b><p>Pick a post and a word, and send your link by DM to everyone who comments.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/sell-digital-products-instagram-upi"><i>6 min read</i><b>How to sell digital products on Instagram</b><p>Sell guides, recipes, presets and notes, paid by UPI or card, delivered instantly.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/link-in-bio-for-realtors"><i>5 min read</i><b>Link in bio for realtors</b><p>What a realtor's page should show: listings, reviews, homes sold and a way to book a call.</p><span>Read →</span></a>
+    </div>
+    <p style="text-align:center;margin-top:22px"><a href="/blog/">All guides →</a></p>
   </div>
 </section>
 

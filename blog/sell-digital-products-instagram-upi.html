@@ -8,10 +8,15 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KCR58T5VW0'); // also report to the Portfolio-analysis property
+  // Count clicks that lead to sign-up (any link to the app), with the page they came from
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="app.getsupergrowth.com"]');
+    if (a) gtag('event', 'sign_up_click', { cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname, transport_type: 'beacon' });
+  });
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>How to Sell PDFs and Digital Products on Instagram with UPI | supergrowth</title>
+<title>How to Sell Digital Products on Instagram with UPI</title>
 <meta name="description" content="Sell guides, recipes, presets and notes straight from Instagram. What to sell, how to price it, and how buyers pay by UPI or card and get the file instantly." />
 <script type="application/ld+json">
 {
@@ -29,7 +34,7 @@
    "headline": "How to Sell PDFs and Digital Products on Instagram with UPI",
    "description": "Sell guides, recipes, presets and notes straight from Instagram. What to sell, how to price it, and how buyers pay by UPI or card and get the file instantly.",
    "datePublished": "2026-12-20",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-23",
    "mainEntityOfPage": "https://getsupergrowth.com/blog/sell-digital-products-instagram-upi",
    "url": "https://getsupergrowth.com/blog/sell-digital-products-instagram-upi",
    "image": "https://getsupergrowth.com/assets/share.png",
@@ -163,6 +168,18 @@
 <h2>Give something away too</h2>
 <p>Not everything has to be paid. A free download in exchange for an email builds a list you own, so you can tell people about your next product without relying on the algorithm.</p>
 <p class="post__next">Next: <a href="/blog/link-in-bio-for-realtors">Link in bio for realtors</a> · <a href="/blog/">All posts</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="moreT">
+  <div class="container">
+    <div class="section__head"><h2 id="moreT">More guides</h2></div>
+    <div class="post-grid">
+<a class="card post-card" href="/blog/what-is-a-link-page"><i>5 min read</i><b>What is a link page?</b><p>One page that holds all your links, so the single link in your Instagram bio can lead everywhere.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/instagram-comment-to-dm"><i>6 min read</i><b>How to auto-DM everyone who comments on your post</b><p>Pick a post and a word, and send your link by DM to everyone who comments.</p><span>Read →</span></a>
+<a class="card post-card" href="/blog/link-in-bio-for-realtors"><i>5 min read</i><b>Link in bio for realtors</b><p>What a realtor's page should show: listings, reviews, homes sold and a way to book a call.</p><span>Read →</span></a>
+    </div>
+    <p style="text-align:center;margin-top:22px"><a href="/blog/">All guides →</a></p>
   </div>
 </section>
 
